@@ -11,9 +11,12 @@ Agenda:
    *   XML-parser
    *   Test content?
    *   Alignment with 1.5?
+   *   Custom controls
+   *   Cues objects
 *   How work?
    *   Tracking of ideas, progress
    *   What repo/fork/branch?
    *   How to integrate (cherry-pick etc)
+   *   Repartition and synchronization
 *   Resources and possible time-plan
 *   AOB
